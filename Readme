@@ -1,0 +1,12 @@
+## Overview
+This is a professional portfolio website built for the MTM6201 Final Project. It includes three pages (Home, About, Contact), developed using Bootstrap 5.3.3 and Animate.css 4.1.1 for animations. The site is fully responsive (320px to ~2500px), accessible, and uses semantic HTML/CSS. Each page has at least three content sections, excluding header and footer, per the project requirements.
+
+## Figma Design
+https://www.figma.com/design/qp3hUxbyoceduzCPuY6Mn9/Portfolio?node-id=2003-403&t=2RWLmnOZKOtVKyNr-0
+## Assets and Resources
+- **Frameworks and Libraries**:
+  - Bootstrap 5.3.3 (https://getbootstrap.com/)
+  - Animate.css 4.1.1 (https://animate.style/)
+- **Fonts**:
+  - Roboto (Google Fonts, https://fonts.google.com/specimen/Roboto)
+stock or copyrighted materials used.

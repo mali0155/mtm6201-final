@@ -1,0 +1,188 @@
+/* Custom Bootstrap variables */
+:root {
+  --bs-primary: #1e40af;
+  --bs-primary-rgb: 30, 64, 175;
+  --bs-secondary: #6b7280;
+  --bs-font-sans-serif: 'Roboto', sans-serif;
+  --bs-body-bg: #f9fafb;
+  --bs-light: #f3f4f6;
+  --bs-accent: #4f46e5;
+}
+
+/* Mobile-first approach */
+body {
+  font-family: var(--bs-font-sans-serif);
+  background-color: var(--bs-body-bg);
+}
+
+/* Navigation styles */
+.navbar-nav .nav-link {
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: var(--bs-primary);
+  background-color: rgba(var(--bs-primary-rgb), 0.1);
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--bs-primary);
+  font-weight: 700;
+}
+
+/* Button hover and focus states */
+.btn-primary {
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #1e3a8a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary:disabled {
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-outline-primary {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--bs-primary);
+  color: #fff;
+  border-color: var(--bs-primary);
+}
+
+.btn-light {
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-light:hover,
+.btn-light:focus {
+  background-color: #e5e7eb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Card hover effects */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.hover-card img {
+  transition: transform 0.3s ease;
+}
+
+.hover-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Gradient background for hero image container */
+.bg-gradient {
+  background: linear-gradient(to bottom right, rgba(var(--bs-primary-rgb), 0.2), rgba(var(--bs-accent), 0.3));
+}
+
+/* Hover effect for skills grid */
+.hover-bg {
+  transition: background-color 0.3s ease;
+}
+
+.hover-bg:hover {
+  background-color: rgba(var(--bs-accent), 0.1);
+}
+
+/* Hover effect for footer links */
+.hover-text:hover {
+  color: var(--bs-primary) !important;
+}
+
+/* Responsive image adjustments */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Accessibility: Skip link styling */
+.visually-hidden-focusable:not(:focus):not(:focus-within) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* Form input focus states */
+.form-control:focus {
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25);
+}
+
+/* Text muted for muted-foreground */
+.text-muted {
+  color: var(--bs-secondary) !important;
+}
+
+/* Custom badge styles */
+.badge.bg-outline-dark {
+  border: 1px solid #000;
+  background-color: transparent;
+  color: #000;
+}
+
+/* Modal success icon */
+.w-16 {
+  width: 4rem;
+}
+
+.h-16 {
+  height: 4rem;
+}
+
+/* Footer icon size */
+.w-8 {
+  width: 2rem;
+}
+
+.h-8 {
+  height: 2rem;
+}
+
+/* Media queries for larger screens */
+@media (min-width: 768px) {
+  .display-4 {
+    font-size: 3.5rem;
+  }
+  .lead {
+    font-size: 1.25rem;
+  }
+  .card {
+    margin-bottom: 1.5rem;
+  }
+  .py-lg-6 {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1200px;
+  }
+  .display-4 {
+    font-size: 4rem;
+  }
+}

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Professional Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a href="#main-content" class="visually-hidden-focusable">Skip to main content</a>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content">
+    <section class="py-5 py-lg-6 animate__animated animate__fadeIn">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="mb-4">
+              <h1 class="display-4 fw-bold">Full-Stack Developer & Designer</h1>
+              <p class="lead text-muted">I craft digital experiences that combine beautiful design with robust functionality. Specializing in React, Node.js, and modern web technologies.</p>
+            </div>
+            <div class="d-flex flex-column flex-sm-row gap-3 mb-4">
+              <a href="contact.html" class="btn btn-primary btn-lg">Get In Touch</a>
+              <a href="#projects" class="btn btn-outline-primary btn-lg">View My Work</a>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge bg-secondary">React</span>
+              <span class="badge bg-secondary">TypeScript</span>
+              <span class="badge bg-secondary">Node.js</span>
+              <span class="badge bg-secondary">Python</span>
+              <span class="badge bg-secondary">PostgreSQL</span>
+              <span class="badge bg-secondary">AWS</span>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="p-4 rounded-3 bg-gradient">
+              <picture>
+                <source media="(min-width: 768px)" srcset="images/profile-large.jpg" sizes="400px">
+                <img src="images/profile-small.jpg" alt="Profile picture of Vishal Malik" class="img-fluid rounded-3" width="400" height="400">
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="py-5 bg-light animate__animated animate__fadeInUp">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="h3 fw-bold">Featured Projects</h2>
+          <p class="text-muted">A selection of my recent work showcasing various technologies and design approaches</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm hover-card">
+              <div class="ratio ratio-16x9">
+                <img src="images/project1.jpg" alt="E-Commerce Platform" class="card-img-top object-fit-cover">
+              </div>
+              <div class="card-body">
+                <h3 class="card-title h5">E-Commerce Platform</h3>
+                <p class="card-text text-muted">Full-stack e-commerce solution with payment integration and admin dashboard</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge bg-outline-dark">React</span>
+                  <span class="badge bg-outline-dark">Node.js</span>
+                  <span class="badge bg-outline-dark">PostgreSQL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm hover-card">
+              <div class="ratio ratio-16x9">
+                <img src="images/project2.jpg" alt="Task Management App" class="card-img-top object-fit-cover">
+              </div>
+              <div class="card-body">
+                <h3 class="card-title h5">Task Management App</h3>
+                <p class="card-text text-muted">Collaborative task management tool with real-time updates and team features</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge bg-outline-dark">TypeScript</span>
+                  <span class="badge bg-outline-dark">React</span>
+                  <span class="badge bg-outline-dark">WebSocket</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm hover-card">
+              <div class="ratio ratio-16x9">
+                <img src="images/project3.jpg" alt="Analytics Dashboard" class="card-img-top object-fit-cover">
+              </div>
+              <div class="card-body">
+                <h3 class="card-title h5">Analytics Dashboard</h3>
+                <p class="card-text text-muted">Business intelligence dashboard with interactive charts and data visualization</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge bg-outline-dark">Python</span>
+                  <span class="badge bg-outline-dark">D3.js</span>
+                  <span class="badge bg-outline-dark">AWS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-5 animate__animated animate__fadeInUp">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="h3 fw-bold">Skills & Technologies</h2>
+          <p class="text-muted">Technologies I work with to bring ideas to life</p>
+        </div>
+        <div class="row row-cols-2 row-cols-md-5 g-3">
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">React</div>
+          </div>
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">TypeScript</div>
+          </div>
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">Node.js</div>
+          </div>
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">Python</div>
+          </div>
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">PostgreSQL</div>
+          </div>
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">AWS</div>
+          </div>
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">Docker</div>
+          </div>
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">Figma</div>
+          </div>
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">Tailwind CSS</div>
+          </div>
+          <div class="col">
+            <div class="p-3 text-center border rounded hover-bg">Next.js</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-5 bg-primary text-white text-center animate__animated animate__fadeIn">
+      <div class="container">
+        <h2 class="h3 fw-bold mb-4">Ready to work together?</h2>
+        <p class="lead mb-4">I'm always interested in discussing new opportunities and projects</p>
+        <a href="contact.html" class="btn btn-light btn-lg">Start a Conversation</a>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-light border-top">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="w-8 h-8 bg-primary rounded"></div>
+            <span class="fw-medium">Vishal Malik</span>
+          </div>
+          <p class="text-muted">Full-Stack Developer & Designer passionate about creating digital experiences that make a difference.</p>
+        </div>
+        <div class="col-md-4">
+          <h4 class="fw-medium mb-3">Quick Links</h4>
+          <div class="d-flex flex-column gap-2">
+            <a href="about.html" class="text-muted text-decoration-none hover-text">About</a>
+            <a href="index.html#projects" class="text-muted text-decoration-none hover-text">Projects</a>
+            <a href="contact.html" class="text-muted text-decoration-none hover-text">Contact</a>
+            <a href="#" class="text-muted text-decoration-none hover-text">Resume</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <h4 class="fw-medium mb-3">Connect With Me</h4>
+          <div class="d-flex gap-2 mb-3">
+            <a href="https://github.com/vishalmalik" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm" aria-label="GitHub">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.12-1.47-1.12-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.52.33 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/vishalmalik" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm" aria-label="LinkedIn">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.59v-5.65c0-1.34-.02-3.06-1.86-3.06-1.86 0-2.15 1.46-2.15 2.96v5.75H9.26V9.01h3.45v1.56h.05c.48-.91 1.66-1.87 3.42-1.87 3.66 0 4.34 2.41 4.34 5.55v6.2zM5.34 7.45c-1.15 0-2.09-.94-2.09-2.09s.94-2.09 2.09-2.09 2.09.94 2.09 2.09-.94 2.09-2.09 2.09zm1.8 13h-3.6V9.01h3.6v11.44zM22 22H2c-.55 0-1-.45-1-1V3c0-.55.45-1 1-1h20c.55 0 1 .45 1 1v18c0 .55-.45 1-1 1z"/></svg>
+            </a>
+            <a href="https://twitter.com/vishalmalik" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm" aria-label="Twitter">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.77.34-1.6.57-2.46.67a4.3 4.3 0 001.88-2.38 8.6 8.6 0 01-2.73 1.04 4.3 4.3 0 00-7.32 3.92A12.2 12.2 0 013 4.79a4.3 4.3 0 001.33 5.74 4.26 4.26 0 01-1.95-.54v.05a4.3 4.3 0 003.44 4.22 4.3 4.3 0 01-1.94.07 4.3 4.3 0 004.01 2.98A8.62 8.62 0 010 19.54a12.17 12.17 0 006.58 1.93c7.9 0 12.22-6.54 12.22-12.22 0-.19 0-.37-.01-.55A8.74 8.74 0 0022.46 6z"/></svg>
+            </a>
+            <a href="mailto:vishal@example.com" class="btn btn-outline-secondary btn-sm" aria-label="Email">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 2l-8 5-8-5V6l8 5 8-5z"/></svg>
+            </a>
+          </div>
+          <p class="text-muted small">Available for freelance work and exciting opportunities</p>
+        </div>
+      </div>
+      <div class="mt-4 pt-4 border-top text-center">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+          <p class="text-muted small">© 2025 Vishal Malik. All rights reserved.</p>
+                  </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
